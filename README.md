@@ -1,1 +1,1 @@
-# odin-recipes
+# odin-recipes is a cookbook that uses relation links to get you to the page in the book with the recipe. this demonstrates relation links and html elements, tags and attributes. 
